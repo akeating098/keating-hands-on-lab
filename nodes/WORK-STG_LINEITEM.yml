@@ -1,0 +1,264 @@
+fileVersion: 1
+id: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+name: STG_LINEITEM
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: Lineitem data as defined by TPC-H
+  isMultisource: false
+  locationName: WORK
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: c9bb2cc6-80f1-4978-8964-2229c75c8d14
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: L_ORDERKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 824d5aa7-fde6-42cb-bd7c-cec3b58ca1ad
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: fc84ed02-b7c6-4d46-bd3e-c8d23f8e812a
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: L_PARTKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 16db25a0-dadc-4da6-a7e2-958e79e5a642
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: d5bc2136-50bf-48d7-8d78-c55130bfc789
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: L_SUPPKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5bfb9896-fd1b-4ede-bfcd-34b048e18fb0
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 790d06d9-f0d9-4889-aa83-a669a13edf19
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: L_LINENUMBER
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 535f81fe-2864-4bf2-be97-1402c72a681b
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: b4934523-9162-4ce4-b364-a0e8b0b1ab5e
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: L_QUANTITY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: e09e2982-1a97-46e6-8a8f-0d1e7b587228
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 43de8772-f20b-4e95-96e8-96a9e4ce5dba
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: L_EXTENDEDPRICE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9c328477-fb2d-455a-8767-1d525189e96f
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f28ab81a-7479-4cac-9d06-5c76fe578016
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: L_DISCOUNT
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 8ca73597-3d1c-4824-82e9-20599c15b1c4
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 93adce10-ce3f-41db-9e30-d499dfe749d7
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: L_TAX
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 60fbf754-3977-456f-a1b7-e1e9eace4d6e
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: d1fc90a0-9650-4d82-ba2b-dcd5fcf16603
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: VARCHAR(1)
+        description: ""
+        name: L_RETURNFLAG
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: d1057651-ff0d-4848-804e-847842b74954
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 539605e9-bb42-406e-8c0f-2355b50576de
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: VARCHAR(1)
+        description: ""
+        name: L_LINESTATUS
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 2fd8a1fe-7512-4d71-af2a-7721d4cadd0d
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: d188f08d-f94c-4836-be29-9710536ab077
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: DATE
+        description: ""
+        name: L_SHIPDATE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: ff4b6fcd-f8a3-4074-98d0-242d6c0bea57
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 589a0ca1-b3e9-4ba9-b650-b250df3c0558
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: DATE
+        description: ""
+        name: L_COMMITDATE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9406df6a-dea0-456d-a1cc-111ef8d8bd1c
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 104f4ff0-1376-4160-a0b5-b9afc332da91
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: DATE
+        description: ""
+        name: L_RECEIPTDATE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: ab2d6686-5b25-4a7e-90b4-fb6d6008575a
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e9956b71-8f5e-49e8-b335-7f05f1b235a8
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: L_SHIPINSTRUCT
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 489d713e-8ae7-465d-8456-0f1ecde3afb9
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: be2532d7-d308-4583-92ef-0fc14e15c360
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: L_SHIPMODE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 10e17abd-7437-4d6b-be0b-60644080805d
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e5fd617c-beda-4de7-a504-6bd9a679f930
+          stepCounter: 5f2f7762-8398-401e-b8ce-cfa40bac8015
+        config: {}
+        dataType: VARCHAR(44)
+        description: ""
+        name: L_COMMENT
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: d8d86faf-84cc-4775-b9e3-ff9d099cac0b
+                stepCounter: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          LINEITEM: 72597c93-20d3-48c6-b6dd-7cde1f06d52b
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: LINEITEM
+        join:
+          joinCondition: FROM {{ ref('SRC', 'LINEITEM') }} "LINEITEM"
+        name: STG_LINEITEM
+        noLinkRefs: []
+  name: STG_LINEITEM
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

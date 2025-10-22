@@ -1,0 +1,166 @@
+fileVersion: 1
+id: efc38529-690f-4359-ab33-cbe7523aae5f
+name: STG_ORDERS
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: Orders data as defined by TPC-H
+  isMultisource: false
+  locationName: WORK
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6d13074f-3bed-474e-9ff6-a2dbc42feb86
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: O_ORDERKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9ce3446b-d41c-47f1-91fe-663e3b85de55
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5c0e13f2-0751-49b5-a6f8-cc2014cb9d80
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: O_CUSTKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5f247849-cab8-4359-9c2b-b2fcc36daf65
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 96785665-bb6c-4968-bbd9-d6eb30b9f722
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: VARCHAR(1)
+        description: ""
+        name: O_ORDERSTATUS
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5fa606ce-aa82-4bc9-a661-8f99161d0296
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 637e3b78-ce4a-4d6e-96db-4b48c5b5240e
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: O_TOTALPRICE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: d576920b-af34-4bb7-9971-c9898f026ef1
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1a772524-819a-4686-8e17-01a3b4f17dbb
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: DATE
+        description: ""
+        name: O_ORDERDATE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 8491daf9-7734-4c31-acb5-ac8a939e7118
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 4ec68308-b1da-4ec5-8a8a-edbc251860ce
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: VARCHAR(15)
+        description: ""
+        name: O_ORDERPRIORITY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a900ac19-7d0e-40c5-a1ad-3a62c688ae20
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: ba865fec-3907-4a5b-a744-b0c919ef941a
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: VARCHAR(15)
+        description: ""
+        name: O_CLERK
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3aba8e91-3795-4a9f-944d-2d9c1cdbd544
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 47b4a3de-1714-46fd-8397-7ee7859520ed
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: O_SHIPPRIORITY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 2718fff0-3810-46a4-9447-2c2e083d69a4
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 26ad520a-6aa8-4545-be66-250786df44f2
+          stepCounter: efc38529-690f-4359-ab33-cbe7523aae5f
+        config: {}
+        dataType: VARCHAR(79)
+        description: ""
+        name: O_COMMENT
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9f5f6525-52ca-428d-a2c5-30eebc504473
+                stepCounter: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          ORDERS: 37a76c2b-b2ad-46e9-bed9-15d223a6a382
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: ORDERS
+        join:
+          joinCondition: FROM {{ ref('SRC', 'ORDERS') }} "ORDERS"
+        name: STG_ORDERS
+        noLinkRefs: []
+  name: STG_ORDERS
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
